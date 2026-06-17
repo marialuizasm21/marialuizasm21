@@ -29,6 +29,8 @@ Unifiquei automaticamente mais de 1000 leads desqualificados que estavam espalha
 
 **Resultado:** Time consulta uma base unificada ao invés de buscar em múltiplas planilhas. Economiza 2-3 horas por semana e permite identificação instantânea de leads elegíveis para requalificação.
 
+[![Ver Repositório](https://img.shields.io/badge/Ver_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marialuizasm21/lead-unification-system)
+
 ---
 
 ### Agente de IA com Integração ao Banco de Dados
@@ -40,16 +42,18 @@ Desenvolvi um agente de IA que se conecta diretamente ao banco de dados via API 
 
 **Resultado:** Redução de 50% no tempo de qualificação (de 40 para 20 minutos). Substituição de estimativas por dados reais do banco. Qualificadores não precisam mais abrir o Metabase manualmente. Democratização do acesso à inteligência de dados para toda a equipe.
 
+[![Ver Repositório](https://img.shields.io/badge/Ver_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marialuizasm21/ai-qualification-agent)
+
 ---
 
 ### Sistema de Validação para Importação no HubSpot
 **Multi-layer quality assurance prevenindo bad data no CRM**
 
-Criei um sistema com 4 camadas de validação que detecta nomes em maiúsculas, bad-fit sem justificativa, fit sympla sem motivo e 18 campos obrigatórios vazios. O sistema processa múltiplos leads em lote, envia notificações automáticas (@menções) para os responsáveis com lista detalhada de erros e mantém histórico completo de auditoria. Quando o lead é corrigido, o sistema identifica automaticamente e envia para importação sem necessidade de revalidação manual.
+Sistema com 4 camadas de validação, notificações automáticas via @menções e histórico completo de auditoria. Processa múltiplos leads em lote e identifica automaticamente correções para reenvio.
 
-**Tecnologias:** Apps Script, integração entre 3 planilhas, sistema de notificação, mapeamento de 50 campos
+**Resultado:** Rastreabilidade completa, eliminação de importações incorretas no HubSpot e métricas permanentes de qualidade.
 
-**Resultado:** Rastreabilidade completa de quem cometeu cada erro e quando corrigiu. Eliminação de importações incorretas no HubSpot. Criação de métricas permanentes de qualidade permitindo análise de melhoria contínua. Testado com 100% de precisão em 33+ leads reais.
+🚧 **Em desenvolvimento** - Repositório será publicado após finalização
 
 ---
 
@@ -140,3 +144,4 @@ Aberta para trocar experiências e discutir: automação de processos, visualiza
 ---
 
 **Curiosidade:** Construí um agente de IA que consulta banco de dados em tempo real, valida 24 campos automaticamente e reduziu pela metade o tempo de qualificação de leads.
+
