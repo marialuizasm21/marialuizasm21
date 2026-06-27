@@ -1,147 +1,96 @@
 # Olá, sou Maria Luiza Moraes
 
-**Estagiária • Estratégia, Gestão e M&A @ Sympla**
+**Growth Intelligence & AI Automation Specialist | Estratégia, Gestão e M&A @ Sympla**
 
-Responsável por processos e melhorias internas na área de Inteligência de Mercado. Desenvolvo automações, painéis de visualização de dados e ferramentas de análise que eliminam erros, economizam tempo e geram insights estratégicos para os times de Inteligência e Comercial.
-
-**Tech:** Apps Script, Python, SQL, IA (Claude), Metabase API, Data Visualization, HubSpot CRM
+Especialista em otimização de funis de Growth e Lead Generation através do desenvolvimento de **AI Pipelines, orquestração de LLMs e engenharia de dados**. Projetos focados em automatizar o enriquecimento de dados, projetar fluxos investigativos via agentes de inteligência artificial e construir modelos automatizados de segmentação que escalam a produtividade comercial.
 
 ---
 
-## O Que Eu Faço
+## My Stack
 
-- Desenvolvo agentes de IA e automações usando prompt engineering e APIs
-- Crio painéis de visualização e dashboards no CRM para acompanhamento de métricas
-- Estruturo e analiso dados para identificar tendências de eventos e oportunidades de mercado
-- Implemento sistemas de validação de dados para garantir qualidade no CRM
-- Construo ferramentas para qualificação de leads e análise de mercado
-
----
-
-## Principais Projetos
-
-### Sistema de Unificação de Leads e Requalificação
-**Multi-source data consolidation com lógica inteligente de requalificação**
-
-Unifiquei automaticamente mais de 1000 leads desqualificados que estavam espalhados em 10+ planilhas diferentes. O sistema identifica duplicados mantendo apenas o registro mais recente, classifica automaticamente o status (Bad Fit permanente, Fit Sympla com requalificação após 6 meses, ou Faixa F) e calcula em tempo real quando cada lead pode ser reabordado.
-
-**Tecnologias:** Apps Script, algoritmos anti-duplicidade, lógica temporal
-
-**Resultado:** Time consulta uma base unificada ao invés de buscar em múltiplas planilhas. Economiza 2-3 horas por semana e permite identificação instantânea de leads elegíveis para requalificação.
-
-[![Ver Repositório](https://img.shields.io/badge/Ver_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marialuizasm21/lead-unification-system)
+<div align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,py,mysql,regex,github,gcp" alt="My Skills" />
+  </a>
+</div>
+<br>
+<div align="left">
+  <img src="https://img.shields.io/badge/Claude_AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude AI" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/HubSpot_CRM-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white" alt="HubSpot" />
+  <img src="https://img.shields.io/badge/Metabase_API-509EE3?style=for-the-badge&logo=metabase&logoColor=white" alt="Metabase" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-FF69B4?style=for-the-badge" alt="Prompt Engineering" />
+  <img src="https://img.shields.io/badge/Data_Sanitization-34A853?style=for-the-badge" alt="Data Sanitization" />
+</div>
 
 ---
 
-### Agente de IA com Integração ao Banco de Dados
-**Advanced automation system com queries real-time ao Metabase**
+## Como transformo dados e IA em receita (Growth & IA Focus)
 
-Desenvolvi um agente de IA que se conecta diretamente ao banco de dados via API do Metabase, extraindo automaticamente informações reais: GMV histórico, User IDs, quantidade de eventos, último mês ativo, segmentos e status comercial. O sistema tem validação dupla (dois checkpoints) para garantir zero erros, exporta automaticamente 24 campos validados para a planilha e segue uma estrutura hierárquica de informações (Resumo Metabase, Histórico Sympla, Histórico Comercial e Contexto Adicional).
+* **Pipelines de IA e LLMs:** Projeto fluxos ponta a ponta que processam logs caóticos e dados não estruturados de CRMs e canais externos, extraindo inteligência de mercado pura.
+* **Enriquecimento Transacional:** Conexão automatizada via APIs e MCP Servers para cruzar comportamento de leads com bancos de dados relacionais em tempo real.
+* **Modelos de Segmentação Ativa:** Substituição de critérios subjetivos por motores algorítmicos e temporais (Flags e Triggers) para priorização determinística de abordagens.
 
-**Tecnologias:** Claude AI, Apps Script, Metabase API, SQL, prompt engineering avançado
+---
 
-**Resultado:** Redução de 50% no tempo de qualificação (de 40 para 20 minutos). Substituição de estimativas por dados reais do banco. Qualificadores não precisam mais abrir o Metabase manualmente. Democratização do acesso à inteligência de dados para toda a equipe.
+## Projetos de Destaque (Growth & AI Portfolio)
+
+### 1. [Agente de Inteligência de Mercado Toqan (IA & API Pipeline)](https://github.com/marialuizasm21/ai-qualification-agent)
+**Orquestração de LLMs e extração automatizada de dados em tempo real via API**
+* **O Desafio:** O processo investigativo de leads consumia de 25 a 40 minutos por produtor. A análise de dados no Metabase era fragmentada, exigindo consultas ID por ID e gerando um gargalo humano de digitação campo a campo.
+* **A Solução Tech:** Desenvolvi um agente conversacional alimentado por Prompt Engineering avançado. O agente consome dumps caóticos de logs, aciona via API/MCP Server consultas SQL customizadas no banco de dados e consolida transações de múltiplos IDs simultâneos em uma narrativa de negócios fluida para o time LDR.
+* **Impacto de Growth:** **Redução de 50% no tempo de qualificação** (de 40 para 20 minutos por lead). Democratização total de dados transacionais para a operação e eliminação completa da digitação manual.
 
 [![Ver Repositório](https://img.shields.io/badge/Ver_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marialuizasm21/ai-qualification-agent)
 
 ---
 
-### Sistema de Validação para Importação no HubSpot
-**Multi-layer quality assurance prevenindo bad data no CRM**
+### 2. [Gatekeeper de Dados (Data Quality & HubSpot Validation)](https://github.com/marialuizasm21/Sistema-import)
+**Sistema automatizado de sanitização e análise preditiva de integridade para CRMs**
+* **O Desafio:** Inputs humanos geravam dados inconsistentes, CNPJs desformatados, e ausência de campos obrigatórios críticos. Erros só eram detectados pós-importação, quebrando pipelines no HubSpot e gerando horas de retrabalho com data cleansing.
+* **A Solução Tech:** Construí uma engine inteligente de validação e processamento em lote em Google Apps Script. O script intercepta a base, aplica máscaras e limpezas via Regex, testa consistência de regras de negócio complexas e retém leads incorretos em loops de correção automática por menções aos responsáveis.
+* **Impacto de Growth:** **Zero erros de sincronização e importação no CRM**. Blindagem completa da base de dados e garantia de governança absoluta (Data Quality) na entrada do funil de vendas.
 
-Sistema com 4 camadas de validação, notificações automáticas via @menções e histórico completo de auditoria. Processa múltiplos leads em lote e identifica automaticamente correções para reenvio.
-
-**Resultado:** Rastreabilidade completa, eliminação de importações incorretas no HubSpot e métricas permanentes de qualidade.
-
-🚧 **Em desenvolvimento** - Repositório será publicado após finalização
-
----
-
-## Data Visualization & Analytics
-
-Além dos sistemas de automação, trabalho com estruturação e visualização de dados:
-
-**Painéis no CRM (HubSpot)**  
-Criação de dashboards customizados para acompanhamento de pipeline, conversão e performance
-
-**Análise de tendências de eventos**  
-Identificação de padrões sazonais, segmentos em crescimento e oportunidades de mercado
-
-**Dashboards automatizados**  
-Conexões com Metabase e planilhas para métricas em tempo real
-
-**Estruturação de dados**  
-Organização e limpeza de bases para análises estratégicas
-
-**Visualizações customizadas**  
-Gráficos e relatórios para suporte à tomada de decisão
+[![Ver Repositório](https://img.shields.io/badge/Ver_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marialuizasm21/Sistema-import)
 
 ---
 
-## Outras Melhorias Implementadas
+### 3. [Sistema de Classificação de Leads e Requalificação (Modelagem Temporal)](https://github.com/marialuizasm21/lead-classification-system)
+**Motor de triagem e cálculo algorítmico de elegibilidade comercial**
+* **O Desafio:** Leads desqualificados por faturamento ou timing ficavam abandonados em múltiplas fontes. A equipe perdia o momento ideal de reabordagem comercial por falta de visibilidade e rastreabilidade temporal.
+* **A Solução Tech:** Desenvolvi um crawler automatizado que varre e consolida dados de mais de 10 planilhas periféricas em um único repositório. O código utiliza estruturas eficientes de dicionários de dados para eliminar duplicidades cruzadas e aplica algoritmos de cálculo temporal (Date Objects) para classificar de forma preditiva os leads elegíveis para reabordagem pós-maturação.
+* **Impacto de Growth:** **Recuperação ativa de leads antes esquecidos**. Integração em background que economiza de 2 a 3 horas semanais por analista e evita que o comercial gaste tempo com leads permanentemente bloqueados.
 
-Além dos sistemas principais, desenvolvi mais de 12 melhorias de processos:
-
-- Classificação automática de flags (Green/Yellow/Red) eliminando erros manuais
-- Formatação condicional automática para identificação visual instantânea de status
-- Dashboards com conexão automática e métricas em tempo real
-- Manutenção de fórmulas após mudanças estruturais (nomenclaturas, colunas)
-- Documentação técnica de scripts para gestão de conhecimento
-- Sistema de identificação rápida economizando 5-10min por lead
-- Validação de duplicados com normalização inteligente de texto
-- Geração automática de relatórios e melhorias em dossiês
+[![Ver Repositório](https://img.shields.io/badge/Ver_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marialuizasm21/lead-classification-system)
 
 ---
 
-## Tecnologias
+### 4. [Sistema Mestre de Qualificação de Leads (Infraestrutura de Funil)](https://github.com/marialuizasm21/sistema-qualificacao-unificado)
+**Arquitetura unificada de orquestração de processos baseada em regras de negócio**
+* **O Desafio:** Operação comercial fragmentada operando em silos isolados, com permissões restritas, estruturas de dados divergentes e alto risco de prospecção duplicada.
+* **A Solução Tech:** Desenvolvi a arquitetura central de governança estrutural de leads. Centralizei as fontes de dados através de automações cross-sheet silenciosas conectadas a um Trigger Unificado. O sistema roda validações de ambiente multicamadas e dispara geradores automáticos de dossiês baseados em lógica condicional fluida.
+* **Impacto de Growth:** Estabeleceu a **Fonte Única de Verdade (Single Source of Truth)** da equipe de qualificação. Padronização absoluta de qualidade dos inputs comerciais e sustentação para escala contínua de volume do funil.
 
-**Linguagens**  
-Google Apps Script (Advanced), Python, SQL
-
-**Ferramentas**  
-Google Sheets, Metabase, HubSpot CRM
-
-**IA & Automação**  
-Claude AI, prompt engineering, validação multicamadas, integração de APIs
-
-**Dados & Analytics**  
-Estruturação de dados, visualização, dashboards, análise de tendências, métricas em tempo real
+[![Ver Repositório](https://img.shields.io/badge/Ver_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marialuizasm21/sistema-qualificacao-unificado)
 
 ---
 
-## Impacto dos Projetos
+## Impacto Consolidado (Métricas de Negócio)
 
-Em 15+ projetos documentados:
-
-- ~100 horas economizadas através de automação
-- 50% de redução no tempo de qualificação de leads
-- 1000+ leads processados e unificados
-- Zero erros em importações automáticas
-- 8 sistemas de automação implementados
-- 12+ melhorias de processos realizadas
-- Painéis e dashboards para acompanhamento estratégico
+* **+100 Horas Operacionais Economizadas** através da substituição de fluxos burocráticos por automações inteligentes.
+* **50% de Redução de SLA** no tempo de qualificação e enriquecimento de dados de novas oportunidades.
+* **100% de Governança sobre Data Quality**, reduzindo falhas de integração no CRM a patamares próximos de zero.
+* **Visão Comercial 360°** estabelecida para mais de 1.000+ leads desqualificados e requalificados historicamente.
 
 ---
 
-## No Momento
-
-- Finalizando sistema de validação automática com notificações
-- Construindo portfólio de automações e melhorias de processos
-- Desenvolvendo análises de tendências de eventos e mercado
-- Explorando arquiteturas avançadas de agentes de IA para inteligência de negócios
-
----
-
-## Vamos Conversar
+## Entre em contato comigo
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-luiza-moraes-98a6b22a8/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/maria.luiza.sm/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Marialuizamoraes23@outlook.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5531993030867)
 
-Aberta para trocar experiências e discutir: automação de processos, visualização de dados, integração com IA, qualidade de dados, inteligência de mercado.
-
----
-
-**Curiosidade:** Construí um agente de IA que consulta banco de dados em tempo real, valida 24 campos automaticamente e reduziu pela metade o tempo de qualificação de leads.
-
+<br>
+<div align="center">
+Desenvolvido com foco em eficiência, dados e inteligência artificial
+</div>
